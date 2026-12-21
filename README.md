@@ -1,0 +1,3 @@
+### Le problème : retrouver vite une règle dans les textes réglementaires longs.
+
+### Les utilisateurs: Juristes, actuaires, conseillers, etc ...
